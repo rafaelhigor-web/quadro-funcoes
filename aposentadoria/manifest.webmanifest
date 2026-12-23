@@ -1,0 +1,21 @@
+{
+ "name": "Sistema de Aposentadoria",
+ "short_name": "Aposentadoria",
+ "start_url": "https://rafaelhigor-web.github.io/quadro-funcoes/aposentadoria/?instalar=1",
+ "scope": "https://rafaelhigor-web.github.io/quadro-funcoes/aposentadoria/",
+ "display": "standalone",
+ "background_color": "#f5f6f8",
+ "theme_color": "#8b243f",
+ "icons": [
+  {
+   "src": "https://rafaelhigor-web.github.io/quadro-funcoes/aposentadoria/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "https://rafaelhigor-web.github.io/quadro-funcoes/aposentadoria/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
